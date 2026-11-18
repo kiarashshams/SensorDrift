@@ -1,0 +1,61 @@
+seed,scenario,detected,detection_delay,false_alarms,false_alarms_per_1000,post_change_alarms,all_alarms
+2000,normal,,,0,0.0,,[]
+2000,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2000,gradual_drift,True,24.0,0,0.0,4.0,"[150, 180, 210, 240]"
+2000,downward_drift,True,24.0,0,0.0,1.0,[150]
+2000,increased_variance,False,,0,0.0,0.0,[]
+2000,normal_variance_control,,,0,0.0,,[]
+2001,normal,,,0,0.0,,[]
+2001,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2001,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2001,downward_drift,True,24.0,0,0.0,1.0,[150]
+2001,increased_variance,True,24.0,0,0.0,1.0,[150]
+2001,normal_variance_control,,,0,0.0,,[]
+2002,normal,,,0,0.0,,[]
+2002,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2002,gradual_drift,True,24.0,0,0.0,4.0,"[150, 180, 210, 240]"
+2002,downward_drift,True,24.0,0,0.0,1.0,[150]
+2002,increased_variance,True,24.0,0,0.0,1.0,[150]
+2002,normal_variance_control,,,0,0.0,,[]
+2003,normal,,,0,0.0,,[]
+2003,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2003,gradual_drift,True,24.0,0,0.0,4.0,"[150, 180, 210, 240]"
+2003,downward_drift,True,24.0,0,0.0,1.0,[150]
+2003,increased_variance,False,,0,0.0,0.0,[]
+2003,normal_variance_control,,,0,0.0,,[]
+2004,normal,,,0,0.0,,[]
+2004,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2004,gradual_drift,True,24.0,0,0.0,4.0,"[150, 180, 210, 240]"
+2004,downward_drift,True,24.0,0,0.0,1.0,[150]
+2004,increased_variance,True,24.0,0,0.0,1.0,[150]
+2004,normal_variance_control,,,0,0.0,,[]
+2005,normal,,,0,0.0,,[]
+2005,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2005,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2005,downward_drift,True,24.0,0,0.0,1.0,[150]
+2005,increased_variance,True,24.0,0,0.0,1.0,[150]
+2005,normal_variance_control,,,0,0.0,,[]
+2006,normal,,,0,0.0,,[]
+2006,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2006,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2006,downward_drift,True,24.0,0,0.0,1.0,[150]
+2006,increased_variance,True,24.0,0,0.0,1.0,[150]
+2006,normal_variance_control,,,0,0.0,,[]
+2007,normal,,,0,0.0,,[]
+2007,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2007,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2007,downward_drift,True,24.0,0,0.0,1.0,[150]
+2007,increased_variance,True,24.0,0,0.0,1.0,[150]
+2007,normal_variance_control,,,0,0.0,,[]
+2008,normal,,,0,0.0,,[]
+2008,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2008,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2008,downward_drift,True,24.0,0,0.0,1.0,[150]
+2008,increased_variance,True,24.0,0,0.0,1.0,[150]
+2008,normal_variance_control,,,0,0.0,,[]
+2009,normal,,,0,0.0,,[]
+2009,sudden_offset,True,24.0,0,0.0,1.0,[150]
+2009,gradual_drift,True,54.0,0,0.0,3.0,"[180, 210, 240]"
+2009,downward_drift,True,24.0,0,0.0,1.0,[150]
+2009,increased_variance,False,,0,0.0,0.0,[]
+2009,normal_variance_control,,,0,0.0,,[]

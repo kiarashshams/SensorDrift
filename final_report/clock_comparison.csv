@@ -1,0 +1,11 @@
+scenario,clock,runs,detection_rate,mean_delay,delay_std,total_false_alarms,mean_false_alarms_per_1000
+gradual_drift,1,10,100.0,62.6,2.170509412813294,0,0.0
+gradual_drift,32,10,100.0,66.0,0.0,0,0.0
+increased_variance,1,10,100.0,10.5,6.9161646404154755,0,0.0
+increased_variance,32,10,100.0,40.4,20.23857702507763,0,0.0
+normal,1,10,,,,0,0.0
+normal,32,10,,,,0,0.0
+normal_variance_control,1,10,,,,0,0.0
+normal_variance_control,32,10,,,,0,0.0
+sudden_offset,1,10,100.0,14.6,0.5163977794943223,0,0.0
+sudden_offset,32,10,100.0,34.0,0.0,0,0.0

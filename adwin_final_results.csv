@@ -1,0 +1,13 @@
+experiment,scenario,delta,clock,feature,detections,number_of_detections
+Default ADWIN - Raw,normal,0.002,32,Raw temperature,[],0
+Default ADWIN - Raw,sudden_offset,0.002,32,Raw temperature,[160],1
+Default ADWIN - Raw,gradual_drift,0.002,32,Raw temperature,[160],1
+Default ADWIN - Raw,increased_variance,0.002,32,Raw temperature,[],0
+Squared Deviation - ADWIN,increased_variance,0.002,1,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.002,32,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.01,1,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.01,32,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.05,1,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.05,32,Squared deviation,[],0
+Squared Deviation - ADWIN,increased_variance,0.1,1,Squared deviation,[236],1
+Squared Deviation - ADWIN,increased_variance,0.1,32,Squared deviation,[],0

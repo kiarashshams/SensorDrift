@@ -1,0 +1,31 @@
+scenario,detector,parameter,experiments,detection_rate,mean_delay,delay_std,total_false_alarms,false_alarm_rate
+gradual_drift,ADWIN,"delta=0.002, clock=1",5,1.0,63.2,1.9235384061671343,0,0.0
+gradual_drift,Page-Hinkley,threshold=10,5,1.0,52.6,2.6076809620810595,0,0.0
+gradual_drift,Page-Hinkley,threshold=20,5,1.0,76.8,1.7888543819998322,0,0.0
+gradual_drift,Page-Hinkley,threshold=30,5,1.0,96.0,2.1213203435596415,0,0.0
+gradual_drift,Page-Hinkley,threshold=5,5,1.0,35.4,3.8470768123342696,0,0.0
+gradual_drift,Page-Hinkley,threshold=50,5,0.2,123.0,,0,0.0
+increased_variance,ADWIN,"delta=0.002, clock=1",5,1.0,9.6,2.0736441353327724,0,0.0
+increased_variance,Page-Hinkley,threshold=10,5,1.0,10.4,6.5038450166036395,11,1.0
+increased_variance,Page-Hinkley,threshold=20,5,1.0,5.4,8.35463942968217,2,0.4
+increased_variance,Page-Hinkley,threshold=30,5,1.0,3.6,3.9115214431215892,0,0.0
+increased_variance,Page-Hinkley,threshold=5,5,1.0,17.0,10.677078252031311,18,1.0
+increased_variance,Page-Hinkley,threshold=50,5,1.0,6.0,4.0,0,0.0
+normal,ADWIN,"delta=0.002, clock=1",5,,,,0,0.0
+normal,Page-Hinkley,threshold=10,5,,,,0,0.0
+normal,Page-Hinkley,threshold=20,5,,,,0,0.0
+normal,Page-Hinkley,threshold=30,5,,,,0,0.0
+normal,Page-Hinkley,threshold=5,5,,,,0,0.0
+normal,Page-Hinkley,threshold=50,5,,,,0,0.0
+normal_variance_control,ADWIN,"delta=0.002, clock=1",5,,,,0,0.0
+normal_variance_control,Page-Hinkley,threshold=10,5,,,,23,1.0
+normal_variance_control,Page-Hinkley,threshold=20,5,,,,9,1.0
+normal_variance_control,Page-Hinkley,threshold=30,5,,,,2,0.4
+normal_variance_control,Page-Hinkley,threshold=5,5,,,,37,1.0
+normal_variance_control,Page-Hinkley,threshold=50,5,,,,1,0.2
+sudden_offset,ADWIN,"delta=0.002, clock=1",5,1.0,14.8,0.44721359549995776,0,0.0
+sudden_offset,Page-Hinkley,threshold=10,5,1.0,9.0,0.7071067811865476,0,0.0
+sudden_offset,Page-Hinkley,threshold=20,5,1.0,20.6,0.8944271909999155,0,0.0
+sudden_offset,Page-Hinkley,threshold=30,5,1.0,33.0,0.9999999999999998,0,0.0
+sudden_offset,Page-Hinkley,threshold=5,5,1.0,3.8,0.4472135954999579,0,0.0
+sudden_offset,Page-Hinkley,threshold=50,5,1.0,61.0,1.7320508075688779,0,0.0

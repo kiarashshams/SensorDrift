@@ -1,0 +1,5 @@
+numpy
+pandas
+river==0.26.1
+matplotlib
+scipy

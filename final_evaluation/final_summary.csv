@@ -1,0 +1,13 @@
+scenario,detector,runs,detection_rate,mean_delay,delay_std,total_false_alarms,mean_false_alarms_per_1000,mean_post_change_alarms
+downward_drift,ADWIN,10,100.0,14.6,0.5163977794943222,0,0.0,1.0
+downward_drift,Page-Hinkley,10,100.0,4.1,0.567646212197547,0,0.0,1.0
+gradual_drift,ADWIN,10,100.0,62.8,2.0976176963403024,0,0.0,1.0
+gradual_drift,Page-Hinkley,10,100.0,33.5,6.670832032063166,0,0.0,2.1
+increased_variance,ADWIN,10,100.0,8.5,3.13581462037113,0,0.0,1.0
+increased_variance,Page-Hinkley,10,100.0,6.0,2.943920288775949,0,0.0,2.9
+normal,ADWIN,10,,,,0,0.0,
+normal,Page-Hinkley,10,,,,0,0.0,
+normal_variance_control,ADWIN,10,,,,0,0.0,
+normal_variance_control,Page-Hinkley,10,,,,0,0.0,
+sudden_offset,ADWIN,10,100.0,14.6,0.5163977794943222,0,0.0,1.0
+sudden_offset,Page-Hinkley,10,100.0,4.1,0.567646212197547,0,0.0,1.0

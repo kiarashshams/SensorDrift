@@ -1,0 +1,60 @@
+=================================================================
+FINAL SENSOR DRIFT DETECTION REPORT
+=================================================================
+
+DETECTORS
+- ADWIN
+- Page-Hinkley
+- Kolmogorov-Smirnov Test
+
+EVALUATION
+- Independent seeds: 2000-2009
+- ADWIN clock: 1
+- ADWIN delta: 0.002
+- KS window size: 30
+- KS significance level: 0.01
+
+IMPORTANT METHODOLOGICAL NOTE
+ADWIN and Page-Hinkley process observations sequentially.
+The KS implementation compares consecutive non-overlapping windows of 30 observations.
+Therefore, detection delays are affected by different detection schedules and are not perfectly equivalent.
+
+DETECTOR SUMMARY
+-----------------------------------------------------------------
+               scenario     detector  runs  detection_rate  mean_delay  delay_std  total_false_alarms  mean_false_alarms_per_1000  mean_post_change_alarms
+          sudden_offset        ADWIN    10           100.0        14.6   0.516398                   0                         0.0                      1.0
+          sudden_offset Page-Hinkley    10           100.0         4.1   0.567646                   0                         0.0                      1.0
+          sudden_offset      KS Test    10           100.0        24.0   0.000000                   0                         0.0                      1.0
+         downward_drift        ADWIN    10           100.0        14.6   0.516398                   0                         0.0                      1.0
+         downward_drift Page-Hinkley    10           100.0         4.1   0.567646                   0                         0.0                      1.0
+         downward_drift      KS Test    10           100.0        24.0   0.000000                   0                         0.0                      1.0
+          gradual_drift        ADWIN    10           100.0        62.8   2.097618                   0                         0.0                      1.0
+          gradual_drift Page-Hinkley    10           100.0        33.5   6.670832                   0                         0.0                      2.1
+          gradual_drift      KS Test    10           100.0        42.0  15.491933                   0                         0.0                      3.4
+     increased_variance        ADWIN    10           100.0         8.5   3.135815                   0                         0.0                      1.0
+     increased_variance Page-Hinkley    10           100.0         6.0   2.943920                   0                         0.0                      2.9
+     increased_variance      KS Test    10            70.0        24.0   0.000000                   0                         0.0                      0.7
+                 normal        ADWIN    10             NaN         NaN        NaN                   0                         0.0                      NaN
+                 normal Page-Hinkley    10             NaN         NaN        NaN                   0                         0.0                      NaN
+                 normal      KS Test    10             NaN         NaN        NaN                   0                         0.0                      NaN
+normal_variance_control        ADWIN    10             NaN         NaN        NaN                   0                         0.0                      NaN
+normal_variance_control Page-Hinkley    10             NaN         NaN        NaN                   0                         0.0                      NaN
+normal_variance_control      KS Test    10             NaN         NaN        NaN                   0                         0.0                      NaN
+
+CLOCK COMPARISON
+-----------------------------------------------------------------
+               scenario  clock  runs  detection_rate  mean_delay  delay_std  total_false_alarms  mean_false_alarms_per_1000
+          gradual_drift      1    10           100.0        62.6   2.170509                   0                         0.0
+          gradual_drift     32    10           100.0        66.0   0.000000                   0                         0.0
+     increased_variance      1    10           100.0        10.5   6.916165                   0                         0.0
+     increased_variance     32    10           100.0        40.4  20.238577                   0                         0.0
+                 normal      1    10             NaN         NaN        NaN                   0                         0.0
+                 normal     32    10             NaN         NaN        NaN                   0                         0.0
+normal_variance_control      1    10             NaN         NaN        NaN                   0                         0.0
+normal_variance_control     32    10             NaN         NaN        NaN                   0                         0.0
+          sudden_offset      1    10           100.0        14.6   0.516398                   0                         0.0
+          sudden_offset     32    10           100.0        34.0   0.000000                   0                         0.0
+
+INTERPRETATION
+The results describe the tested synthetic scenarios and parameter configurations.
+They do not establish universal superiority or guarantee performance on real sensor traffic.

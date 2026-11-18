@@ -1,0 +1,7 @@
+scenario,runs,detection_rate,mean_delay,delay_std,total_false_alarms,mean_false_alarms_per_1000,mean_post_change_alarms
+downward_drift,10,100.0,24.0,0.0,0,0.0,1.0
+gradual_drift,10,100.0,42.0,15.491933384829668,0,0.0,3.4
+increased_variance,10,70.0,24.0,0.0,0,0.0,0.7
+normal,10,,,,0,0.0,
+normal_variance_control,10,,,,0,0.0,
+sudden_offset,10,100.0,24.0,0.0,0,0.0,1.0

@@ -1,0 +1,181 @@
+seed,scenario,detector,detected,detection_delay,false_alarms,false_alarms_per_1000,post_change_alarms
+2000,normal,ADWIN,,,0,0.0,
+2000,normal,Page-Hinkley,,,0,0.0,
+2000,sudden_offset,ADWIN,1.0,14.0,0,0.0,1.0
+2000,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2000,gradual_drift,ADWIN,1.0,65.0,0,0.0,1.0
+2000,gradual_drift,Page-Hinkley,1.0,34.0,0,0.0,2.0
+2000,downward_drift,ADWIN,1.0,14.0,0,0.0,1.0
+2000,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2000,increased_variance,ADWIN,1.0,8.0,0,0.0,1.0
+2000,increased_variance,Page-Hinkley,1.0,8.0,0,0.0,3.0
+2000,normal_variance_control,ADWIN,,,0,0.0,
+2000,normal_variance_control,Page-Hinkley,,,0,0.0,
+2001,normal,ADWIN,,,0,0.0,
+2001,normal,Page-Hinkley,,,0,0.0,
+2001,sudden_offset,ADWIN,1.0,14.0,0,0.0,1.0
+2001,sudden_offset,Page-Hinkley,1.0,3.0,0,0.0,1.0
+2001,gradual_drift,ADWIN,1.0,61.0,0,0.0,1.0
+2001,gradual_drift,Page-Hinkley,1.0,34.0,0,0.0,2.0
+2001,downward_drift,ADWIN,1.0,14.0,0,0.0,1.0
+2001,downward_drift,Page-Hinkley,1.0,3.0,0,0.0,1.0
+2001,increased_variance,ADWIN,1.0,11.0,0,0.0,1.0
+2001,increased_variance,Page-Hinkley,1.0,1.0,0,0.0,2.0
+2001,normal_variance_control,ADWIN,,,0,0.0,
+2001,normal_variance_control,Page-Hinkley,,,0,0.0,
+2002,normal,ADWIN,,,0,0.0,
+2002,normal,Page-Hinkley,,,0,0.0,
+2002,sudden_offset,ADWIN,1.0,14.0,0,0.0,1.0
+2002,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2002,gradual_drift,ADWIN,1.0,64.0,0,0.0,1.0
+2002,gradual_drift,Page-Hinkley,1.0,35.0,0,0.0,2.0
+2002,downward_drift,ADWIN,1.0,14.0,0,0.0,1.0
+2002,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2002,increased_variance,ADWIN,1.0,15.0,0,0.0,1.0
+2002,increased_variance,Page-Hinkley,1.0,8.0,0,0.0,2.0
+2002,normal_variance_control,ADWIN,,,0,0.0,
+2002,normal_variance_control,Page-Hinkley,,,0,0.0,
+2003,normal,ADWIN,,,0,0.0,
+2003,normal,Page-Hinkley,,,0,0.0,
+2003,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2003,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2003,gradual_drift,ADWIN,1.0,65.0,0,0.0,1.0
+2003,gradual_drift,Page-Hinkley,1.0,39.0,0,0.0,2.0
+2003,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2003,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2003,increased_variance,ADWIN,1.0,7.0,0,0.0,1.0
+2003,increased_variance,Page-Hinkley,1.0,7.0,0,0.0,4.0
+2003,normal_variance_control,ADWIN,,,0,0.0,
+2003,normal_variance_control,Page-Hinkley,,,0,0.0,
+2004,normal,ADWIN,,,0,0.0,
+2004,normal,Page-Hinkley,,,0,0.0,
+2004,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2004,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2004,gradual_drift,ADWIN,1.0,60.0,0,0.0,1.0
+2004,gradual_drift,Page-Hinkley,1.0,35.0,0,0.0,2.0
+2004,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2004,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2004,increased_variance,ADWIN,1.0,5.0,0,0.0,1.0
+2004,increased_variance,Page-Hinkley,1.0,4.0,0,0.0,3.0
+2004,normal_variance_control,ADWIN,,,0,0.0,
+2004,normal_variance_control,Page-Hinkley,,,0,0.0,
+2005,normal,ADWIN,,,0,0.0,
+2005,normal,Page-Hinkley,,,0,0.0,
+2005,sudden_offset,ADWIN,1.0,14.0,0,0.0,1.0
+2005,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2005,gradual_drift,ADWIN,1.0,60.0,0,0.0,1.0
+2005,gradual_drift,Page-Hinkley,1.0,26.0,0,0.0,2.0
+2005,downward_drift,ADWIN,1.0,14.0,0,0.0,1.0
+2005,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2005,increased_variance,ADWIN,1.0,7.0,0,0.0,1.0
+2005,increased_variance,Page-Hinkley,1.0,7.0,0,0.0,2.0
+2005,normal_variance_control,ADWIN,,,0,0.0,
+2005,normal_variance_control,Page-Hinkley,,,0,0.0,
+2006,normal,ADWIN,,,0,0.0,
+2006,normal,Page-Hinkley,,,0,0.0,
+2006,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2006,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2006,gradual_drift,ADWIN,1.0,64.0,0,0.0,1.0
+2006,gradual_drift,Page-Hinkley,1.0,38.0,0,0.0,2.0
+2006,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2006,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2006,increased_variance,ADWIN,1.0,7.0,0,0.0,1.0
+2006,increased_variance,Page-Hinkley,1.0,7.0,0,0.0,2.0
+2006,normal_variance_control,ADWIN,,,0,0.0,
+2006,normal_variance_control,Page-Hinkley,,,0,0.0,
+2007,normal,ADWIN,,,0,0.0,
+2007,normal,Page-Hinkley,,,0,0.0,
+2007,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2007,sudden_offset,Page-Hinkley,1.0,5.0,0,0.0,1.0
+2007,gradual_drift,ADWIN,1.0,63.0,0,0.0,1.0
+2007,gradual_drift,Page-Hinkley,1.0,18.0,0,0.0,3.0
+2007,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2007,downward_drift,Page-Hinkley,1.0,5.0,0,0.0,1.0
+2007,increased_variance,ADWIN,1.0,7.0,0,0.0,1.0
+2007,increased_variance,Page-Hinkley,1.0,3.0,0,0.0,4.0
+2007,normal_variance_control,ADWIN,,,0,0.0,
+2007,normal_variance_control,Page-Hinkley,,,0,0.0,
+2008,normal,ADWIN,,,0,0.0,
+2008,normal,Page-Hinkley,,,0,0.0,
+2008,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2008,sudden_offset,Page-Hinkley,1.0,5.0,0,0.0,1.0
+2008,gradual_drift,ADWIN,1.0,61.0,0,0.0,1.0
+2008,gradual_drift,Page-Hinkley,1.0,36.0,0,0.0,2.0
+2008,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2008,downward_drift,Page-Hinkley,1.0,5.0,0,0.0,1.0
+2008,increased_variance,ADWIN,1.0,12.0,0,0.0,1.0
+2008,increased_variance,Page-Hinkley,1.0,11.0,0,0.0,3.0
+2008,normal_variance_control,ADWIN,,,0,0.0,
+2008,normal_variance_control,Page-Hinkley,,,0,0.0,
+2009,normal,ADWIN,,,0,0.0,
+2009,normal,Page-Hinkley,,,0,0.0,
+2009,sudden_offset,ADWIN,1.0,15.0,0,0.0,1.0
+2009,sudden_offset,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2009,gradual_drift,ADWIN,1.0,65.0,0,0.0,1.0
+2009,gradual_drift,Page-Hinkley,1.0,40.0,0,0.0,2.0
+2009,downward_drift,ADWIN,1.0,15.0,0,0.0,1.0
+2009,downward_drift,Page-Hinkley,1.0,4.0,0,0.0,1.0
+2009,increased_variance,ADWIN,1.0,6.0,0,0.0,1.0
+2009,increased_variance,Page-Hinkley,1.0,4.0,0,0.0,4.0
+2009,normal_variance_control,ADWIN,,,0,0.0,
+2009,normal_variance_control,Page-Hinkley,,,0,0.0,
+2000,normal,KS Test,,,0,0.0,
+2000,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2000,gradual_drift,KS Test,1.0,24.0,0,0.0,4.0
+2000,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2000,increased_variance,KS Test,0.0,,0,0.0,0.0
+2000,normal_variance_control,KS Test,,,0,0.0,
+2001,normal,KS Test,,,0,0.0,
+2001,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2001,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2001,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2001,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2001,normal_variance_control,KS Test,,,0,0.0,
+2002,normal,KS Test,,,0,0.0,
+2002,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2002,gradual_drift,KS Test,1.0,24.0,0,0.0,4.0
+2002,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2002,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2002,normal_variance_control,KS Test,,,0,0.0,
+2003,normal,KS Test,,,0,0.0,
+2003,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2003,gradual_drift,KS Test,1.0,24.0,0,0.0,4.0
+2003,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2003,increased_variance,KS Test,0.0,,0,0.0,0.0
+2003,normal_variance_control,KS Test,,,0,0.0,
+2004,normal,KS Test,,,0,0.0,
+2004,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2004,gradual_drift,KS Test,1.0,24.0,0,0.0,4.0
+2004,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2004,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2004,normal_variance_control,KS Test,,,0,0.0,
+2005,normal,KS Test,,,0,0.0,
+2005,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2005,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2005,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2005,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2005,normal_variance_control,KS Test,,,0,0.0,
+2006,normal,KS Test,,,0,0.0,
+2006,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2006,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2006,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2006,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2006,normal_variance_control,KS Test,,,0,0.0,
+2007,normal,KS Test,,,0,0.0,
+2007,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2007,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2007,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2007,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2007,normal_variance_control,KS Test,,,0,0.0,
+2008,normal,KS Test,,,0,0.0,
+2008,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2008,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2008,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2008,increased_variance,KS Test,1.0,24.0,0,0.0,1.0
+2008,normal_variance_control,KS Test,,,0,0.0,
+2009,normal,KS Test,,,0,0.0,
+2009,sudden_offset,KS Test,1.0,24.0,0,0.0,1.0
+2009,gradual_drift,KS Test,1.0,54.0,0,0.0,3.0
+2009,downward_drift,KS Test,1.0,24.0,0,0.0,1.0
+2009,increased_variance,KS Test,0.0,,0,0.0,0.0
+2009,normal_variance_control,KS Test,,,0,0.0,

@@ -313,10 +313,3 @@ At an earlier point, `git status` showed:
 
 This is historical status only. Re-run `git status --short` to determine the current state.
 
-## 10. How to continue in a new ChatGPT conversation
-
-Upload this file and, when needed, the relevant current scripts and CSV outputs. Start with a message such as:
-
-> Continue the SensorDrift project using `PROJECT_CONTEXT.md` as the handover reference. Preserve previous work and decisions. We are currently at Section 7: inspect `calibrate_matched_far.py` lines 190–215 before changing the ADWIN grid. Guide me step by step in Persian, with executable WSL commands.
-
-Do not assume the repository files or experiment outputs are visible in a new conversation unless they are uploaded or otherwise accessible.

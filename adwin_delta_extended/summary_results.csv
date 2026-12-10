@@ -1,0 +1,11 @@
+contamination_type,contamination_level,estimator,delta,false_alarms,runs,far
+outlier,10,Mean_Std,0.982,2,100,0.02
+outlier,10,Mean_Std,0.985,2,100,0.02
+outlier,10,Mean_Std,0.99,2,100,0.02
+outlier,10,Mean_Std,0.995,2,100,0.02
+outlier,10,Mean_Std,0.999,2,100,0.02
+outlier,20,Mean_Std,0.982,0,100,0.0
+outlier,20,Mean_Std,0.985,0,100,0.0
+outlier,20,Mean_Std,0.99,0,100,0.0
+outlier,20,Mean_Std,0.995,0,100,0.0
+outlier,20,Mean_Std,0.999,0,100,0.0

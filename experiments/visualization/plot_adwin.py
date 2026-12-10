@@ -61,7 +61,7 @@ for ax, scenario in zip(axes, scenarios):
         )
 
     # Mark known sudden change
-    if scenario == ["sudden_offset", "increased_variance"]:
+    if scenario in ["sudden_offset", "increased_variance"]:
         ax.axvline(
             126,
             linestyle=":",

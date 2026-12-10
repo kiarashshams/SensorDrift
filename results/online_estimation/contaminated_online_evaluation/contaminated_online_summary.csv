@@ -1,0 +1,13 @@
+contamination_type,estimator,detector,runs,detected_runs,mean_pre_change_false_alarms,total_pre_change_false_alarms,mean_post_change_alarms,mean_detection_delay,mean_restricted_delay,total_alarms,detection_rate,missed_runs
+drift,Mean_Std,ADWIN,100,100,0.0,0,1.0,16.37,16.37,100,1.0,0
+drift,Mean_Std,Page-Hinkley,100,100,0.0,0,1.39,19.9,19.9,139,1.0,0
+drift,Median_MAD,ADWIN,100,100,0.0,0,1.0,10.4,10.4,100,1.0,0
+drift,Median_MAD,Page-Hinkley,100,100,0.0,0,3.15,6.35,6.35,315,1.0,0
+drift,Oracle,ADWIN,100,100,0.0,0,1.0,9.57,9.57,100,1.0,0
+drift,Oracle,Page-Hinkley,100,100,0.0,0,3.41,5.22,5.22,341,1.0,0
+outlier,Mean_Std,ADWIN,100,100,0.0,0,1.0,16.19,16.19,100,1.0,0
+outlier,Mean_Std,Page-Hinkley,100,100,0.0,0,1.33,21.24,21.24,133,1.0,0
+outlier,Median_MAD,ADWIN,100,100,0.0,0,1.0,10.42,10.42,100,1.0,0
+outlier,Median_MAD,Page-Hinkley,100,100,0.0,0,3.08,6.77,6.77,308,1.0,0
+outlier,Oracle,ADWIN,100,100,0.0,0,1.0,9.57,9.57,100,1.0,0
+outlier,Oracle,Page-Hinkley,100,100,0.0,0,3.41,5.22,5.22,341,1.0,0

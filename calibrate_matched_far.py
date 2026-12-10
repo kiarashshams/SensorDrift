@@ -3,6 +3,8 @@ import pandas as pd
 from pathlib import Path
 from river.drift import ADWIN, PageHinkley
 
+from project_paths import CALIBRATION_RESULTS_DIR
+
 CALIBRATION_SEEDS = range(6000, 6100)
 VALIDATION_SEEDS = range(7000, 7100)
 
@@ -22,7 +24,7 @@ PH_THRESHOLDS = np.unique(
     np.round(np.geomspace(1, 500, 40), 4)
 )
 
-OUTPUT_DIR = Path("matched_far_calibration")
+OUTPUT_DIR = CALIBRATION_RESULTS_DIR / "matched_far_calibration"
 
 
 def wilson_ci(successes, trials, z=1.959963984540054):
@@ -351,7 +353,7 @@ def main():
                         f"{np.mean(validation_alarms):.3f}"
                     )
 
-    OUTPUT_DIR.mkdir(exist_ok=True)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     pd.DataFrame(calibration_records).to_csv(
         OUTPUT_DIR / "calibration_detailed.csv",

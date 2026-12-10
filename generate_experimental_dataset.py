@@ -1,8 +1,10 @@
-﻿import argparse
+import argparse
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+from project_paths import EXPERIMENTAL_DATASETS_DIR
 
 
 N = 250
@@ -64,10 +66,7 @@ def main():
 
     df = generate_dataset(args.seed)
 
-    output_dir = (
-        Path(__file__).resolve().parent
-        / "experimental_datasets"
-    )
+    output_dir = EXPERIMENTAL_DATASETS_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
 
     output_path = (

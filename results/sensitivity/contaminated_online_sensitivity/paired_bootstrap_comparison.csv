@@ -1,0 +1,13 @@
+contamination,level,detector,runs,mean_paired_difference,ci95_low,ci95_high,median_paired_difference,mad_faster_fraction
+drift,5,ADWIN,100,-3.36,-4.17,-2.64,-2.0,0.84
+drift,5,Page-Hinkley,100,-6.95,-7.93,-5.99,-7.0,0.9
+drift,10,ADWIN,100,-5.97,-7.05,-4.9897500000000035,-4.0,0.95
+drift,10,Page-Hinkley,100,-13.55,-14.89,-12.22,-12.0,1.0
+drift,20,ADWIN,100,-13.56,-16.39025,-11.14,-9.0,1.0
+drift,20,Page-Hinkley,100,-23.12,-24.98,-21.31,-22.0,1.0
+outlier,5,ADWIN,100,-3.18,-4.05,-2.43,-2.0,0.82
+outlier,5,Page-Hinkley,100,-7.0,-7.96,-6.07,-7.0,0.9
+outlier,10,ADWIN,100,-5.77,-6.93,-4.75,-4.0,0.94
+outlier,10,Page-Hinkley,100,-14.47,-15.9,-13.06,-13.0,1.0
+outlier,20,ADWIN,100,-12.16,-14.84025,-10.099750000000004,-9.0,1.0
+outlier,20,Page-Hinkley,100,-30.37,-32.32,-28.41,-29.5,1.0

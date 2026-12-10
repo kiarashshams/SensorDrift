@@ -221,95 +221,131 @@ Do not use final-test seeds to tune parameters. The final test has not yet been 
 
 ### 6.4 Current script and settings
 
-Current script: `calibrate_matched_far.py`
+Main calibration script: `calibrate_matched_far.py`
 
 Recorded implementation settings:
 
 - `TARGET_FAR = 0.05`
 - `ADWIN_DELTAS = np.geomspace(1e-6, 0.1, 31)`
-- ADWIN constructed as `ADWIN(delta=float(parameter), clock=1)`
-- Page-Hinkley thresholds use a geometric grid from 1 to 500 (40 values, rounded/uniqued).
-- Page-Hinkley common settings: `min_instances=30`, `delta=0.005`, `alpha=0.9999`, `mode="up"`
-- Contamination levels: 5%, 10%, 20%
-- Contamination types: outlier and drift
-- Estimators: Oracle, Mean_Std, Median_MAD
-- The script writes outputs to `matched_far_calibration/`:
-  - `calibration_detailed.csv`
-  - `validation_detailed.csv`
-  - `matched_far_summary.csv`
+- ADWIN is constructed with `clock=1`.
+- Page-Hinkley thresholds use a geometric grid from 1 to 500 (40 values, rounded and uniqued).
+- Page-Hinkley common settings: `min_instances=30`, `delta=0.005`, `alpha=0.9999`, `mode="up"`.
+- Contamination levels: 5%, 10%, and 20%.
+- Contamination types: outlier and drift.
+- Estimators: Oracle, Mean_Std, and Median_MAD.
+- Calibration outputs are stored in `results/calibration/matched_far_calibration/`.
 
-The script's exact current contents should be checked before editing. The above reflects the recorded design, not a fresh inspection of the file.
+Main calibration outputs:
 
-### 6.5 Initial ADWIN result and unresolved issue
+- `calibration_detailed.csv`
+- `validation_detailed.csv`
+- `matched_far_summary.csv`
 
-The user ran `python calibrate_matched_far.py` and shared summary rows showing that, for every displayed contamination type/level/estimator combination:
+Extended ADWIN validation outputs are stored separately under:
 
-- The selected ADWIN parameter was `0.1`, the upper edge of the current grid.
-- Calibration FAR was 0.00 or 0.01.
-- Validation FAR was 0.00.
+`results/matched_far/adwin_matched_far_validation_extended/`
 
-This indicates that the current ADWIN grid did not reach the 5% target. The selected value is at the grid boundary, so the current result should not be described as a successful 5%-matched calibration.
+### 6.5 Extended ADWIN validation
 
-Next actions:
+The initial 100-seed validation was extended with 500 additional seeds, resulting in 600 validation seeds per condition.
 
-1. Inspect the `choose_threshold` implementation around lines 190–215.
-2. Verify how ADWIN sensitivity changes with delta in the installed River version / actual experiment.
-3. If appropriate, expand the ADWIN grid beyond 0.1 (for example, test a wider range up to 0.9) and rerun calibration/validation.
-4. Check whether each condition can attain a FAR near 5% without exceeding the target.
-5. If a condition cannot attain the target, report the attainable FAR honestly; do not force a parameter choice or claim matched FAR.
-6. Review Page-Hinkley calibration results separately; do not assume it reached the target.
-7. Only after calibration and validation are satisfactory, run the final independent test on seeds 8000–8099.
+The results show that achieved validation FAR varies substantially across estimator and contamination conditions. It does not consistently match the 5% target.
 
-The user was previously asked to run:
+Important observations:
+
+- Three configurations have Wilson 95% confidence intervals entirely above 5%:
+  - Drift 5% / Mean_Std
+  - Outlier 5% / Mean_Std
+  - Outlier 5% / Median_MAD
+- Two configurations have Wilson 95% confidence intervals entirely below 5%:
+  - Drift 20% / Mean_Std
+  - Outlier 20% / Mean_Std
+- The confidence intervals for the remaining configurations include 5%. This does not establish equivalence to the target FAR.
+- Oracle results are identical across the six contamination labels because the same normal stream is used for Oracle under each label. These repeated results are not independent evidence across contamination scenarios.
+
+The additional 500 seeds were selected after inspecting the initial 100-seed validation results. Therefore, the combined 600-seed analysis must be described as an extended exploratory validation, not as a fully untouched final test.
+
+The detailed results and Wilson confidence intervals are documented in `MATCHED_FAR_EXPERIMENT.md`.
+
+The final test seed range, 8000–8099, remains unused.
+
+### 6.6 Transformation diagnostic
+
+A separate diagnostic investigated how warm-up contamination affects the estimated noise and transformed detector input.
+
+The observations show that:
+
+- Mean_Std estimates increasingly larger noise levels as outlier contamination increases.
+- The mean transformed value decreases as the estimated noise increases.
+- Median_MAD is also affected, but its estimated noise increases less than Mean_Std in the tested conditions.
+- Oracle remains constant because it uses the known data-generation parameters.
+
+These observations support the hypothesis that warm-up contamination can inflate estimated noise and reduce the scale of the transformed detector input. This may contribute to reduced ADWIN sensitivity in some conditions.
+
+However, the diagnostic does not establish causality or prove that noise inflation is the sole explanation for the observed FAR differences.
+
+A controlled Fixed-scale versus Estimated-scale experiment is needed to isolate this effect.
+
+## 7. Research status and next steps
+
+The main research direction is **Estimation-aware Drift Detection**.
+
+The central question is how online estimation of baseline and noise affects drift detection performance, particularly when detector thresholds depend on signal scale.
+
+The current evidence does not establish that ADWIN achieves a stable 5% FAR across all estimator and contamination conditions.
+
+The next research steps are:
+
+1. Conduct a controlled Fixed-scale versus Estimated-scale experiment to isolate the effect of noise estimation.
+2. Further investigate online estimation of the true baseline and noise level.
+3. Examine downward drift independently, using independent noise realizations or explicitly identifying the experiment as a symmetry check.
+4. Continue fair comparisons with Page-Hinkley and KS-based methods. A sliding-window KS comparison should be considered, or its different detection granularity should be clearly distinguished.
+5. Evaluate detection delay, false alarms, detection rate, and confidence intervals. Where appropriate, include precision, recall, F1, and computational cost.
+6. Investigate online normalization and the effect of signal scale on detector thresholds.
+7. Connect the synthetic experiments to public wearable-sensor datasets such as SisFall and UP-Fall.
+8. Define the distinction between actual sensor drift and legitimate changes in user activity. Consider controlled injection of bias, gain, noise, and orientation changes to establish ground truth.
+9. Investigate the downstream effect of undetected sensor drift on activity or fall-detection performance.
+10. Preserve the final test seeds (8000–8099) until the experimental protocol and parameter choices are frozen.
+
+The distinction between sensor drift and natural activity changes is important: a change in sensor readings does not necessarily indicate sensor degradation.
+
+## 8. Repository organization and Git workflow
+
+The repository is organized into the following main areas:
+
+- `datasets/`: synthetic and online experiment datasets.
+- `experiments/`: experiment scripts grouped by research stage.
+- `results/`: generated experiment outputs, grouped by category.
+- `reports/`: research reports and documentation.
+- `project_paths.py`: centralized project paths.
+- `PROJECT_CONTEXT.md`: current project state and working context.
+- `MATCHED_FAR_EXPERIMENT.md`: detailed Matched-FAR methodology and results.
+
+Experiment scripts should be executed as Python modules from the project root when applicable. For example:
 
 ```bash
-sed -n '190,215p' calibrate_matched_far.py
+python -m experiments.matched_far.validate_adwin_matched_far
 ```
 
-The output has not yet been provided. Continue from this exact point.
+Before committing changes:
 
-## 7. Immediate next step
+1. Inspect `git status --short`.
+2. Review source changes and generated outputs.
+3. Stage only intended files; do not use `git add .` blindly.
+4. Use a descriptive commit message for each meaningful milestone.
+5. Push reviewed commits regularly.
 
-In WSL, from the project directory:
+Do not commit temporary files, duplicate datasets, local environment files, or unreviewed experimental outputs.
 
-```bash
-cd /mnt/c/Projects/SensorDrift
-sed -n '190,215p' calibrate_matched_far.py
-```
+## 9. Research integrity and reproducibility notes
 
-Share the output before changing the script. The goal is to inspect the parameter-selection logic first, then make the smallest justified change.
-
-## 8. Git workflow
-
-Before making changes:
-
-```bash
-git status --short
-git diff -- calibrate_matched_far.py
-```
-
-After a reviewed experiment milestone:
-
-1. Inspect changed files and generated outputs.
-2. Stage only intended source files and selected report/results files.
-3. Use a descriptive commit message.
-4. Push after reviewing what will be included.
-
-Do not stage all files blindly with `git add .`, because the repository has previously contained multiple untracked experiment scripts and output directories.
-
-## 9. Known repository hygiene notes
-
-At an earlier point, `git status` showed:
-
-- `calibrate_detectors_v2.py` modified only by an end-of-file newline difference according to the recorded `git diff`.
-- Several untracked experiment scripts and output directories, including:
-  - `calibrate_detectors.py`
-  - `evaluate_calibrated_detectors.py`
-  - `evaluate_false_alarms.py`
-  - `evaluate_warmup_estimators.py`
-  - `evaluate_warmup_contamination.py`
-  - `evaluate_contaminated_online.py`
-  - `evaluate_contaminated_online_sensitivity.py`
-
-This is historical status only. Re-run `git status --short` to determine the current state.
-
+- Keep calibration, validation, and final-test data separate.
+- Never use final-test seeds to tune detector parameters.
+- Report observed FAR together with Wilson confidence intervals.
+- Do not describe a confidence interval containing 5% as proof of exact FAR matching.
+- Clearly distinguish exploratory validation from a fully independent final test.
+- Preserve unsuccessful and inconclusive conditions in reported results.
+- Treat diagnostic observations as evidence supporting hypotheses, not as proof of causality.
+- Distinguish sensor drift from legitimate changes in sensor activity.
+- Record software versions, experiment settings, seed ranges, and output locations so that experiments can be reproduced.
+- Do not modify previous experimental results when reorganizing repository paths.
